@@ -1,0 +1,10 @@
+# Datos descargados y salidas grandes: se regeneran con los scripts
+*/datos/
+*.parquet
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+
+# Ficheros de bloqueo de LibreOffice
+.~lock.*

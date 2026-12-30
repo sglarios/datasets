@@ -1,0 +1,6 @@
+pandas
+pyarrow
+huggingface_hub
+tokenizers==0.23.3
+matplotlib
+jupyter
