@@ -28,7 +28,7 @@ El detalle de cada tipo de basura, cuántos documentos afecta y por qué se deci
 | 5. Fuera los docs con algún 13-grama del examen BPB v1.2 ([lista](resultados/descontaminados.csv)) | 39.873 | 387,8 M |
 | 6. Umbral de 200 caracteres | 36.989 | 387,5 M |
 
-El umbral se eligió con una muestra etiquetada a mano de 50 documentos entre 100 y 200 caracteres: solo 3 tenían valor. La muestra se regenera igual con `python scripts/muestra_ds015.py` (semilla fija); el fichero con las etiquetas se subirá a `notas/`.
+El umbral se eligió con una [muestra etiquetada a mano](notas/muestra_ds015_100_200.csv) de 50 documentos entre 100 y 200 caracteres (J = joya, B = basura): solo 3 tenían valor, los tres poemas breves. La muestra se regenera igual con `python scripts/muestra_ds015.py` (semilla fija) y se resume con `--resultado`.
 
 ## Reproducir
 

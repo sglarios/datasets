@@ -41,7 +41,8 @@ def main():
     csv = f.AQUI / "notas" / f"muestra_ds015_{args.desde}_{args.hasta}.csv"
 
     if args.resultado:
-        m = pd.read_csv(csv, sep=";", encoding="utf-8-sig")
+        # Excel guarda con punto y coma y LibreOffice suele hacerlo con comas: se detecta solo
+        m = pd.read_csv(csv, sep=None, engine="python", encoding="utf-8-sig")
         e = m["etiqueta"].astype(str).str.strip().str.upper().str[0]
         print(e.value_counts().to_string())
         j = (e == "J").sum()
