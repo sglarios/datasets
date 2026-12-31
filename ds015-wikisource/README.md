@@ -49,7 +49,7 @@ python scripts/filtrar_ds015.py --umbral 200    # además cuenta tokens (unos 15
 | `notebooks/explorar_ds015.ipynb` | Exploración inicial de los datos |
 | `resultados/` | Tamaño final, líneas repetidas y documentos descontaminados |
 
-El tokenizador necesita `tokenizers==0.23.3`: con la 1.x falla su propio `verify.py`.
+`requirements.txt` fija `tokenizers==0.23.3`, la versión con la que se entrenó el tokenizador. La 1.x cambió la API (hay que llamar a `Tokenizer.compile()` antes de codificar), así que con ella fallan el `verify.py` de parametro-golfo y `filtrar_ds015.py`. Los tokens son los mismos: con la 1.0.1 y `compile()` salen idénticos, id a id, en los 36.989 documentos.
 
 ## Licencia de los datos
 
